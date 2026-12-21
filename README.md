@@ -17,17 +17,17 @@
 </p>
 
 <p>
-  <a href="https://github.com/mahdiMGF2/mirzabot/stargazers">
-    <img src="https://img.shields.io/github/stars/mahdiMGF2/mirzabot?style=flat-square&color=f5c518" alt="Stars"/>
+  <a href="https://github.com/miladdehaghi/mirzabot-custom/stargazers">
+    <img src="https://img.shields.io/github/stars/miladdehaghi/mirzabot-custom?style=flat-square&color=f5c518" alt="Stars"/>
   </a>
-  <a href="https://github.com/mahdiMGF2/mirzabot/network/members">
-    <img src="https://img.shields.io/github/forks/mahdiMGF2/mirzabot?style=flat-square" alt="Forks"/>
+  <a href="https://github.com/miladdehaghi/mirzabot-custom/network/members">
+    <img src="https://img.shields.io/github/forks/miladdehaghi/mirzabot-custom?style=flat-square" alt="Forks"/>
   </a>
-  <a href="https://github.com/mahdiMGF2/mirzabot/issues">
-    <img src="https://img.shields.io/github/issues/mahdiMGF2/mirzabot?style=flat-square" alt="Issues"/>
+  <a href="https://github.com/miladdehaghi/mirzabot-custom/issues">
+    <img src="https://img.shields.io/github/issues/miladdehaghi/mirzabot-custom?style=flat-square" alt="Issues"/>
   </a>
-  <a href="https://github.com/mahdiMGF2/mirzabot/blob/main/LICENSE">
-    <img src="https://img.shields.io/github/license/mahdiMGF2/mirzabot?style=flat-square" alt="License"/>
+  <a href="https://github.com/miladdehaghi/mirzabot-custom/blob/feature/product-hwid-limit/LICENSE">
+    <img src="https://img.shields.io/github/license/miladdehaghi/mirzabot-custom?style=flat-square" alt="License"/>
   </a>
   <img src="https://img.shields.io/badge/PHP-8.4.27%2B-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP 8.4.27+"/>
 </p>
@@ -115,6 +115,7 @@ The full manual is at **[mirzabot.com/docs](https://mirzabot.com/docs/)**: 61 pa
 - Automated config creation for every purchase, with QR codes
 - Trial accounts, bulk purchase and On-Hold services
 - Renewal, extra volume, extra time and location change
+- Product-level HWID limits for controlling the number of devices per subscription
 
 **Customers**
 - Telegram Mini App
@@ -152,7 +153,7 @@ The full manual is at **[mirzabot.com/docs](https://mirzabot.com/docs/)**: 61 pa
 Run this as **root**:
 
 ```bash
-curl -o install.sh -L https://raw.githubusercontent.com/mahdiMGF2/mirzabot/main/install.sh && bash install.sh
+curl -o install.sh -L https://raw.githubusercontent.com/miladdehaghi/mirzabot-custom/feature/product-hwid-limit/install.sh && bash install.sh
 ```
 
 After the first install, open the same menu any time with `mirza`:
@@ -232,14 +233,14 @@ If Mirza Bot helps your business, you can support its development with a crypto 
 
 ## 👥 Contributors
 
-<a href="https://github.com/mahdiMGF2/mirzabot/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=mahdiMGF2/mirzabot" alt="Contributors"/>
+<a href="https://github.com/miladdehaghi/mirzabot-custom/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=miladdehaghi/mirzabot-custom" alt="Contributors"/>
 </a>
 
 ---
 
 <div align="center">
 
-📖 [Documentation](https://mirzabot.com/docs/) · 💬 [Channel](https://t.me/mirzapanel) · 👥 [Group](https://t.me/mirzapanelgroup) · ⭐ [Star on GitHub](https://github.com/mahdiMGF2/mirzabot)
+📖 [Documentation](https://mirzabot.com/docs/) · 💬 [Channel](https://t.me/mirzapanel) · 👥 [Group](https://t.me/mirzapanelgroup) · ⭐ [Star on GitHub](https://github.com/miladdehaghi/mirzabot-custom)
 
 </div>
